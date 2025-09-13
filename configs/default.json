@@ -1,0 +1,40 @@
+{
+  "seed": 17,
+  "grid": {
+    "nx": 80,
+    "ny": 80,
+    "dx": 0.001,
+    "dy": 0.001
+  },
+  "phys": {
+    "alpha": 1.2e-05,
+    "h_base": 16.0,
+    "rho_cp": 1600000.0,
+    "t_amb": 25.0
+  },
+  "sim": {
+    "dt": 0.001,
+    "t_end": 15.0
+  },
+  "sensors": {
+    "grid": 5,
+    "noise_std": 0.15
+  },
+  "control": {
+    "target_peak": 75.0,
+    "kp": 0.03,
+    "ki": 0.002,
+    "kd": 0.01,
+    "pwm_rate_limit": 0.03
+  },
+  "traffic": {
+    "level": 1.0
+  },
+  "memory": {
+    "num_banks": 8,
+    "rows_per_bank": 32768,
+    "cols_per_bank": 1024,
+    "voltage": 1.2,
+    "frequency": 1600000000
+  }
+}
